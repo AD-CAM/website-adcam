@@ -282,5 +282,37 @@
 	{
         "src": "bell-arbre.png",
         "alt": "Logo de Bell'Arbre"
+    },
+	{
+        "src": "axyllus.jpg",
+        "alt": "Logo de Axyllus"
+    },
+	{
+        "src": "memoire-dor.png",
+        "alt": "Logo de Mémoire d'Or"
+    },
+	{
+        "src": "lte.jpg",
+        "alt": "Logo de LTE"
+    },
+	{
+        "src": "beltoise-et-fils",
+        "alt": "Logo de Beltoise et Fils SaRL"
+    },
+	{
+        "src": "kapsul.jpg",
+        "alt": "Logo de Kapsul"
+    },
+	{
+        "src": "vba-automobiles.jpg",
+        "alt": "Logo de VBA Automobiles"
+    },
+	{
+        "src": "lantana-paysage.jpg",
+        "alt": "Logo de Lantana Paysage"
+    },
+	{
+        "src": "dem-metrologie.png",
+        "alt": "Logo de D.E.M Métrologie"
     }
 ]
